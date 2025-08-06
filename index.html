@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+
+    <title>Quiz Mitológico</title>
+
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="greek-symbol symbol-1">🏛️</div>
+
+      <div class="greek-symbol symbol-2">🏺</div>
+
+      <div class="greek-symbol symbol-3">🔱</div>
+
+      <div class="greek-symbol symbol-4">🦉</div>
+
+      <div class="header">
+        <h1>QUIZ MITOLÓGICO</h1>
+
+        <div class="subtitle">Desafio dos Deuses</div>
+        <div class="greek-flag">
+          <div class="blue"></div>
+          <div class="white"></div>
+          <div class="blue"></div>
+        </div>
+      </div>
+
+      <div id="intro-screen" class="screen active">
+        <div class="quiz-logo">
+          <i class="fa-solid fa-gavel"></i>
+        </div>
+
+        <h2>Bem-vindo ao Monte Olimpo!</h2>
+
+        <div class="intro-text">
+          <p>Responda às perguntas e prove seu valor perante os deuses!</p>
+
+          <p><i class="fa-solid fa-book"></i> Fase 1: Deuses e Titãs</p>
+
+          <p><i class="fa-solid fa-scroll"></i> Fase 2: Heróis e Monstros</p>
+
+          <p><i class="fa-solid fa-mask"></i> Fase 3: Lendas e Lugares</p>
+        </div>
+
+        <button id="start-btn" class="btn">
+          <i class="fa-solid fa-bolt"></i> Iniciar Jornada
+        </button>
+      </div>
+
+      <div id="quiz-screen" class="screen">
+        <div class="phase-indicator" id="phase-display">
+          Fase 1: Deuses e Titãs
+        </div>
+
+        <div class="stats">
+          <div class="score">Pontos: <span id="score">0</span></div>
+
+          <div>Pergunta: <span id="current-question">1</span>/10</div>
+        </div>
+
+        <div class="progress-container">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+
+        <div class="question-container">
+          <div class="question" id="question">Carregando pergunta...</div>
+                         
+          <div class="options" id="options"></div>
+        </div>
+                   
+        <button id="next-btn" class="btn" disabled>
+                          <i class="fa-solid fa-arrow-right"></i> Próxima
+          Pergunta            
+        </button>
+               
+      </div>
+                             
+      <div id="result-screen" class="screen">
+                   
+        <div class="quiz-logo">
+                          <i class="fa-solid fa-medal"></i>            
+        </div>
+                   
+        <h2>Sua Jornada Acabou!</h2>
+                               
+        <div class="result-container">
+                         
+          <div class="food-icon">
+                                <i class="fa-solid fa-trophy"></i>              
+             
+          </div>
+                         
+          <div class="final-score">
+            Pontuação: <span id="final-score">0</span>
+          </div>
+                                         
+          <div class="phase-result">
+                                <span>Fase 1: Deuses e Titãs</span>            
+                    <span><span id="phase1-score">0</span> pontos</span>        
+                   
+          </div>
+                         
+          <div class="phase-result">
+                                <span>Fase 2: Heróis e Monstros</span>          
+                      <span><span id="phase2-score">0</span> pontos</span>      
+                     
+          </div>
+                         
+          <div class="phase-result">
+                                <span>Fase 3: Lendas e Lugares</span>          
+                      <span><span id="phase3-score">0</span> pontos</span>      
+                     
+          </div>
+                                         
+          <div class="message" id="message"></div>
+                         
+          <div class="level" id="level-message"></div>
+                     
+        </div>
+                               
+        <button id="restart-btn" class="btn">
+                          <i class="fa-solid fa-redo"></i> Recomeçar            
+        </button>
+               
+      </div>
+         
+    </div>
+       
+    <script src="/js/quiz.js"></script>
+  </body>
+</html>
